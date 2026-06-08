@@ -1,0 +1,6 @@
+{
+  "name": "Brand Builder",
+  "description": "Describe your product and visualize it consistently across billboard, newspaper, and social post mediums using the Nano-Banana model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
